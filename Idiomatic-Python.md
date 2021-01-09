@@ -1,5 +1,3 @@
-# Idiomatic Python
-
 ## Iterating over __`\*\*args`__
 
 ```python
